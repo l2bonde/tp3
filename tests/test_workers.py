@@ -15,4 +15,4 @@ def test_create_worker2():
         qualification="Électricien",
         anciennete=5
     )
-    assert not worker.anciennete != 5
+    assert worker.anciennete == 5

@@ -1,7 +1,13 @@
+"""
+Module Main - Module principal du projet
+Contient ....
+utilisation .....
+
+"""
+from datetime import date
+from typing import List
 from fastapi import FastAPI, HTTPException
 from pydantic import BaseModel
-from datetime import date
-from typing import List, Optional
 
 app = FastAPI(
     title="API de gestion de tâches et ouvriers",

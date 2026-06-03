@@ -3,4 +3,5 @@ uvicorn
 pydantic
 pytest
 pylint
+flake8
 pytest-cov
