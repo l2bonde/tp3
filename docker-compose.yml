@@ -1,7 +1,7 @@
 services:
   app:
     build: .
-    container_name: tp2v2-api
+    container_name: tp3-api
     ports:
       - "8000:8000"
     volumes:
