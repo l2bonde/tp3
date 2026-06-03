@@ -14,3 +14,6 @@ jobs:
     - run: pip install flake8
     - run: flake8 app
     - run: pytest --cov=app
+    - name: Build Docker Image
+      run: docker build -t tp3-api .
+
